@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT License"
+issueTrackerURL="https://github.com/SmartStreamLabs/create-utilities-neoforge/issues"
+
+[[mods]]
+modId="createutilities"
+version="0.3.3"
+displayName="Create Utilities (Unofficial Port)"
+displayURL="https://modrinth.com/mod/create-utilities"
+logoFile="icon.png"
+credits="Original mod by Duquee_. NeoForge 1.21.1 unofficial port maintained by SmartStreamLabs."
+authors="Duquee_, SmartStreamLabs"
+description='''Unofficial NeoForge 1.21.1 port of Create Utilities for Create 6.0.9, maintained by SmartStreamLabs with original attribution preserved.'''
+
+[[dependencies.createutilities]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.createutilities]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.createutilities]]
+modId="create"
+type="required"
+versionRange="[6.0.9,6.1.0)"
+ordering="NONE"
+side="BOTH"

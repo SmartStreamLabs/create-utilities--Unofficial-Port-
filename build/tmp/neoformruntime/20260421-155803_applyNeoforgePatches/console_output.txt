@@ -1,0 +1,29 @@
+--------------------------------------------------------------------------------
+
+Command-Line:
+ - C:\Program Files\Eclipse Adoptium\jdk-21.0.5.11-hotspot\bin\java.exe
+ - -jar
+ - C:\Users\Gebruiker\.gradle\caches\modules-2\files-2.1\io.codechicken\DiffPatch\2.0.0.36\5b32f9baa0c0371c0dc80a3b88794960af0c6b44\DiffPatch-2.0.0.36-all.jar
+ - C:\Users\Gebruiker\.gradle\caches\neoformruntime\intermediate_results\patch_d8ed504af533cade3d2c4085bf5a54afc793d46f_output.zip
+ - C:\Users\Gebruiker\.gradle\caches\modules-2\files-2.1\net.neoforged\neoforge\21.1.222\7db5c122c8a399e3afc40107fbaa0533664355ec\neoforge-21.1.222-userdev.jar
+ - --prefix
+ - patches/
+ - --patch
+ - --archive
+ - ZIP
+ - --output
+ - ./output.zip
+ - --log-level
+ - WARN
+ - --mode
+ - OFFSET
+ - --archive-rejects
+ - ZIP
+ - --reject
+ - ./outputRejects.zip
+ - --base-path-prefix
+ - a/
+ - --modified-path-prefix
+ - b/
+--------------------------------------------------------------------------------
+
